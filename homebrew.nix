@@ -12,6 +12,7 @@
     # necessary
     "clash-verge-rev"
     "tailscale-app"
+    "syncthing-app"
 
     # necessary for development
     "visual-studio-code"
