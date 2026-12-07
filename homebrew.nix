@@ -1,28 +1,21 @@
 { ... }:
 {
   homebrew.enable = true;
-  homebrew.taps = [
-    "anomalyco/tap"
-  ];
   # homebrew.formulae = [];
-  homebrew.brews = [
-    "opencode-v2"
-  ];
   homebrew.casks = [
     # necessary
     "clash-verge-rev"
     "tailscale-app"
     "syncthing-app"
+    "keepassxc"
 
     # necessary for development
     "visual-studio-code"
     "ghostty"
-    "iterm2"
     "firefox"
 
     # cover Apple’s mess
     "raycast"
-    "rectangle"
     "keycastr"
     "stats"
     "keka"
@@ -34,6 +27,7 @@
     "iina"
     "vlc"
     # "mpv"
+    "stolendata-mpv"
     "obs"
     "anki"
     "motrix"
@@ -54,9 +48,6 @@
     "onyx"
 
     "chromium"
-
-    "codex"
-    "cherry-studio"
 
     "zed"
 

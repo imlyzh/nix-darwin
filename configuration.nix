@@ -16,6 +16,9 @@
   environment.systemPackages = with pkgs; [
     libiconv
     rustup
+    age
+    autossh
+    gh
   ];
   environment.variables = {
     LIBRARY_PATH = "${pkgs.libiconv}/lib";
