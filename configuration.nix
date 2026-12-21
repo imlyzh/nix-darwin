@@ -3,6 +3,15 @@
   nix.enable = false;
   nix.settings.experimental-features = [ "nix-command" "flakes" ];
   nix.settings.auto-optimise-store = true;
+  # macOS 上多数高校镜像站缺少 darwin 缓存，保留官方 cache.nixos.org 优先，MirrorZ 仅作较低优先级兜底
+  # 注意：当前 nix.enable = false（由 Determinate Nix 管理），本机实际生效位置为 /etc/nix/nix.custom.conf
+  nix.settings.extra-substituters = [
+    "https://mirrors.cernet.edu.cn/nix-channels/store?priority=50"
+  ];
+  nix.settings.extra-trusted-substituters = [
+    "https://mirrors.cernet.edu.cn/nix-channels/store"
+    "https://mirrors.cernet.edu.cn/nix-channels/store?priority=50"
+  ];
   nix.package = pkgs.nix;
 
   system.stateVersion = 6;

@@ -44,6 +44,7 @@
 
     # optional
     "rustdesk"
+    "moonlight"
     "github"
     "onyx"
 
