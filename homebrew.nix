@@ -50,6 +50,9 @@
 
     "chromium"
 
+    "antigravity-cli"
+    "codex"
+
     "zed"
 
     "spotify"
